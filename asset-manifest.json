@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Umeed-/static/css/main.79333ac1.css",
+    "main.js": "/Umeed-/static/js/main.e49a683d.js",
+    "static/js/453.0e4c81ef.chunk.js": "/Umeed-/static/js/453.0e4c81ef.chunk.js",
+    "index.html": "/Umeed-/index.html",
+    "main.79333ac1.css.map": "/Umeed-/static/css/main.79333ac1.css.map",
+    "main.e49a683d.js.map": "/Umeed-/static/js/main.e49a683d.js.map",
+    "453.0e4c81ef.chunk.js.map": "/Umeed-/static/js/453.0e4c81ef.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.79333ac1.css",
+    "static/js/main.e49a683d.js"
+  ]
+}
